@@ -1,0 +1,308 @@
+index.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>V R Construction Company - Infrastructure & Civil Engineering Since 1998</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Setting the default font to Inter */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #111827; /* Dark background */
+        }
+        /* Primary Gold/Amber Accent Color */
+        .gold-accent {
+            color: #fbbf24; 
+        }
+        .bg-gold-accent {
+            background-color: #fbbf24;
+        }
+        /* Custom hero background to match the logo's black/gold feel */
+        .hero-bg {
+            background-color: #000000; 
+            background-image: linear-gradient(rgba(0, 0, 0, 0.95), rgba(0, 0, 0, 0.8)), url('https://placehold.co/1920x800/1f2937/fbbf24?text=VR+INFRASTRUCTURE');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="min-h-screen antialiased text-gray-200">
+
+    <!-- Header & Navigation -->
+    <header class="bg-gray-900 shadow-xl sticky top-0 z-10 border-b border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <!-- Logo (Stylized to match the provided image) -->
+            <div class="flex items-center space-x-3">
+                 <!-- Inline SVG Hard Hat Icon (Matching the gold glow) -->
+                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-8 h-8 gold-accent drop-shadow-[0_0_5px_rgba(251,191,36,0.8)]">
+                    <path fill-rule="evenodd" d="M3.557 2.016a.75.75 0 011.666-.345l.93.93A6.75 6.75 0 0112 3.75c1.802 0 3.52.378 5.107 1.054l.93-.93a.75.75 0 011.666.345c.42.923.468 1.9.155 2.802l-.66 1.884a.75.75 0 01-.115.158 7.502 7.502 0 00-6.155 6.425V17.25c0 .414.336.75.75.75h.75a.75.75 0 000-1.5H12a.75.75 0 00-.75.75v1.5c0 .414.336.75.75.75h.75a3 3 0 11-5.715-1.332.75.75 0 01-.158-.115L3.402 7.82A8.995 8.995 0 013 5.483c.046-1.168.307-2.18.557-3.467z" clip-rule="evenodd" />
+                </svg>
+                <div class="text-2xl font-black text-white">
+                    V R <span class="gold-accent">CONSTRUCTION</span>
+                </div>
+            </div>
+            
+            <!-- Contact Info (Visible on desktop) -->
+            <div class="hidden md:flex items-center space-x-6">
+                <div class="text-sm">
+                    <p class="font-semibold text-gray-400">Since 1998</p>
+                    <p class="text-gray-200 hover:gold-accent transition duration-300">
+                        <a href="tel:+91808504322">808504322</a>
+                    </p>
+                </div>
+                <a href="#contact" class="bg-gold-accent text-gray-900 py-2 px-4 rounded-lg font-bold hover:bg-amber-500 transition duration-300 shadow-lg shadow-amber-400/30">
+                    Project Inquiry
+                </a>
+            </div>
+            
+            <!-- Mobile Menu Icon (Placeholder for touch) -->
+            <button class="md:hidden text-gray-200 hover:gold-accent p-2 rounded-full transition duration-300">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor" class="w-6 h-6">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Hero Section -->
+    <main class="hero-bg py-20 sm:py-28 lg:py-40 text-white shadow-2xl">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight leading-tight">
+                Decades of Civil <span class="gold-accent">Engineering Excellence</span>
+            </h1>
+            <p class="mt-6 text-xl text-gray-400 max-w-4xl mx-auto font-light">
+                V R Construction Company is a full-scale firm operating since **1998**, specializing in the design and execution of major infrastructure: canals, roadways, dams, and bridges.
+            </p>
+            <div class="mt-12 flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-6">
+                <!-- Primary CTA (Large touch target) -->
+                <a href="#services" class="inline-flex items-center justify-center px-10 py-4 border border-transparent text-lg font-bold rounded-xl text-gray-900 bg-gold-accent hover:bg-amber-500 transition duration-300 shadow-2xl shadow-amber-400/50 transform hover:scale-105 active:scale-95">
+                    Explore Our Projects
+                </a>
+                <!-- Secondary CTA -->
+                <a href="#about" class="inline-flex items-center justify-center px-10 py-4 border border-gray-600 text-lg font-medium rounded-xl text-white hover:bg-gray-800 transition duration-300 transform hover:scale-105 active:scale-95">
+                    Our 25+ Year History
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <!-- About Section: Experience and Scale -->
+    <section id="about" class="py-16 sm:py-24 bg-gray-900 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                
+                <!-- Text Content -->
+                <div>
+                    <h2 class="text-base gold-accent font-semibold tracking-wide uppercase">Since 1998</h2>
+                    <p class="mt-2 text-3xl font-bold tracking-tight text-white sm:text-4xl">
+                        Two Decades of Reliable Infrastructure Building
+                    </p>
+                    <p class="mt-4 text-gray-400 text-lg">
+                        Operating since 1998, V R Construction Company has built a reputation on durability, efficiency, and on-site precision. We undertake the design and execution of major civil engineering projects like canals, roadways, vaultways, dams, and bridges.
+                    </p>
+                    <p class="mt-4 text-gray-400 text-lg">
+                        Our extensive hands-on experience includes successfully completing projects involving **4,000 to 7,000 meters of canal construction** and numerous other road and structural developments, reflecting disciplined project management and technical mastery.
+                    </p>
+                </div>
+                
+                <!-- Metrics/Highlight Box -->
+                <div class="p-8 bg-gray-800 border-l-4 border-gold-accent rounded-xl shadow-2xl">
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0">
+                                <span class="text-5xl font-extrabold gold-accent">25+</span>
+                            </div>
+                            <div class="ml-4">
+                                <h3 class="text-xl font-bold text-white">Years of Operation</h3>
+                                <p class="text-gray-400">Proving reliability and stability since 1998.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0">
+                                <span class="text-5xl font-extrabold gold-accent">7000+</span>
+                            </div>
+                            <div class="ml-4">
+                                <h3 class="text-xl font-bold text-white">Meters of Major Canals</h3>
+                                <p class="text-gray-400">Successfully delivered large-scale water management infrastructure.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Services / Capabilities Section -->
+    <section id="services" class="py-16 sm:py-24 bg-gray-800 border-t border-gray-700">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h2 class="text-base gold-accent font-semibold tracking-wide uppercase">Technical Expertise</h2>
+                <p class="mt-2 text-3xl font-bold tracking-tight text-white sm:text-4xl">
+                    The Scope of V R Construction's Projects
+                </p>
+            </div>
+
+            <div class="mt-12 grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3">
+                
+                <!-- Service 1: Canals & Waterways -->
+                <div class="p-8 bg-gray-900 rounded-xl shadow-2xl border-b-4 border-gold-accent hover:bg-gray-700 transition duration-300">
+                    <div class="text-gray-900 mb-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-8 h-8 gold-accent"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a.75.75 0 11-1.5 0 .75.75 0 011.5 0zm-5.75 1.5a.75.75 0 11-1.5 0 .75.75 0 011.5 0zM12 21.75l-4.75-4.75L12 11.25l4.75 4.75L12 21.75z" /></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-white">Canals & Waterways</h3>
+                    <p class="mt-3 text-gray-400">
+                        Design and execution of major irrigation, flood control, and transport canals up to 7,000 meters in length.
+                    </p>
+                </div>
+                
+                <!-- Service 2: Roadways & Bridges -->
+                <div class="p-8 bg-gray-900 rounded-xl shadow-2xl border-b-4 border-gold-accent hover:bg-gray-700 transition duration-300">
+                    <div class="text-gray-900 mb-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-8 h-8 gold-accent"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21v-8.25m0 0l-3.75 3.75M12 12.75l3.75 3.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-white">Roadways & Vaultways</h3>
+                    <p class="mt-3 text-gray-400">
+                        Durable construction of roads, bridges, and underpass structures for reliable transport infrastructure.
+                    </p>
+                </div>
+
+                <!-- Service 3: Major Civil Works -->
+                <div class="p-8 bg-gray-900 rounded-xl shadow-2xl border-b-4 border-gold-accent hover:bg-gray-700 transition duration-300">
+                    <div class="text-gray-900 mb-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-8 h-8 gold-accent"><path stroke-linecap="round" stroke-linejoin="round" d="M12 18h.01M8.25 20.25h7.5A2.25 2.25 0 0018 18V6a2.25 2.25 0 00-2.25-2.25h-7.5A2.25 2.25 0 006 6v12a2.25 2.25 0 002.25 2.25z" /></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-white">Dams & Structural Reliability</h3>
+                    <p class="mt-3 text-gray-400">
+                        Execution of dams and large structural projects, ensuring long-term strength and stability.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Equipment Fleet Section -->
+    <section class="py-16 sm:py-24 bg-gray-900 border-t border-gray-700">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="lg:text-center">
+                <h2 class="text-base gold-accent font-semibold tracking-wide uppercase">Operational Advantage</h2>
+                <p class="mt-2 text-3xl font-bold tracking-tight text-white sm:text-4xl">
+                    Owned Fleet. Disciplined Execution.
+                </p>
+                <p class="mt-4 text-xl text-gray-400 max-w-2xl lg:mx-auto">
+                    We maintain strict quality control and meet aggressive deadlines thanks to our complete, modern, in-house fleet of equipment.
+                </p>
+            </div>
+
+            <div class="mt-12 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                
+                <div class="p-4 rounded-xl">
+                    <p class="text-5xl font-extrabold gold-accent">JCBs</p>
+                    <p class="mt-1 text-gray-400 text-sm">Precision Excavation</p>
+                </div>
+                <div class="p-4 rounded-xl">
+                    <p class="text-5xl font-extrabold gold-accent">Mixers</p>
+                    <p class="mt-1 text-gray-400 text-sm">Concrete Quality</p>
+                </div>
+                <div class="p-4 rounded-xl">
+                    <p class="text-5xl font-extrabold gold-accent">Earth</p>
+                    <p class="mt-1 text-gray-400 text-sm">Heavy Movement</p>
+                </div>
+                <div class="p-4 rounded-xl">
+                    <p class="text-5xl font-extrabold gold-accent">Tools</p>
+                    <p class="mt-1 text-gray-400 text-sm">On-Site Efficiency</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 sm:py-24 bg-gray-700 border-t border-gray-600">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="lg:text-center">
+                <h2 class="text-base gold-accent font-semibold tracking-wide uppercase">Get in Touch</h2>
+                <p class="mt-2 text-3xl font-bold tracking-tight text-white sm:text-4xl">
+                    Discuss Your Next Infrastructure Project
+                </p>
+            </div>
+
+            <div class="mt-12 grid grid-cols-1 md:grid-cols-2 gap-12">
+                
+                <!-- Contact Details Card -->
+                <div class="p-8 bg-gray-900 rounded-xl shadow-2xl border-t-4 border-gold-accent">
+                    <h3 class="text-2xl font-bold text-white mb-6">V R Construction Direct Lines</h3>
+
+                    <div class="space-y-6">
+                        <!-- Email -->
+                        <div class="flex items-start">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-6 h-6 flex-shrink-0 gold-accent mt-1"><path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0l-7.5 7.5-7.5-7.5" /></svg>
+                            <div class="ml-4">
+                                <p class="text-lg font-medium text-white">Project Email</p>
+                                <a href="mailto:info.vrconstructiongroup@gmail.com" class="text-gray-400 hover:gold-accent transition duration-300">info.vrconstructiongroup@gmail.com</a>
+                            </div>
+                        </div>
+
+                        <!-- Phone 1 -->
+                        <div class="flex items-start">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-6 h-6 flex-shrink-0 gold-accent mt-1"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75l10.5 10.5 10.5-10.5" /><path stroke-linecap="round" stroke-linejoin="round" d="M12 21.75l-10.5-10.5L12 1.5l10.5 10.5L12 21.75" /></svg>
+                            <div class="ml-4">
+                                <p class="text-lg font-medium text-white">Direct Line 1</p>
+                                <a href="tel:+91808504322" class="text-gray-400 hover:gold-accent transition duration-300">808504322</a>
+                            </div>
+                        </div>
+
+                        <!-- Phone 2 -->
+                        <div class="flex items-start">
+                             <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-6 h-6 flex-shrink-0 gold-accent mt-1"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75l10.5 10.5 10.5-10.5" /><path stroke-linecap="round" stroke-linejoin="round" d="M12 21.75l-10.5-10.5L12 1.5l10.5 10.5L12 21.75" /></svg>
+                            <div class="ml-4">
+                                <p class="text-lg font-medium text-white">Direct Line 2</p>
+                                <a href="tel:+917224806854" class="text-gray-400 hover:gold-accent transition duration-300">7224806854</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Simple Inquiry Form (Mockup) -->
+                <div class="p-8 bg-gray-900 rounded-xl shadow-2xl border-t-4 border-gold-accent">
+                    <h3 class="text-2xl font-bold text-white mb-6">Request a Consultation</h3>
+                    <form action="#" method="POST" class="space-y-6">
+                        <div>
+                            <label for="name" class="block text-sm font-medium text-gray-400">Full Name / Company</label>
+                            <input type="text" id="name" name="name" class="mt-1 block w-full rounded-lg border-gray-700 bg-gray-800 text-white shadow-sm focus:border-gold-accent focus:ring-gold-accent p-3" placeholder="Enter your name or company">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-gray-400">Email Address</label>
+                            <input type="email" id="email" name="email" class="mt-1 block w-full rounded-lg border-gray-700 bg-gray-800 text-white shadow-sm focus:border-gold-accent focus:ring-gold-accent p-3" placeholder="Enter your email">
+                        </div>
+                        <div>
+                            <label for="message" class="block text-sm font-medium text-gray-400">Project Brief</label>
+                            <textarea id="message" name="message" rows="4" class="mt-1 block w-full rounded-lg border-gray-700 bg-gray-800 text-white shadow-sm focus:border-gold-accent focus:ring-gold-accent p-3" placeholder="Describe your project needs..."></textarea>
+                        </div>
+                        <button type="submit" class="w-full inline-flex justify-center py-3 px-4 border border-transparent rounded-xl shadow-sm text-base font-bold text-gray-900 bg-gold-accent hover:bg-amber-500 transition duration-300 transform hover:scale-[1.01] active:scale-[0.99]">
+                            Submit Inquiry
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white border-t border-gray-700">
+        <div class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
+            <div class="md:flex md:justify-between md:items-center">
+                <div class="space-y-4">
+                    <div class="text-xl font-black text-white">
+                        V R <span class="gold-accent">CONSTRUCTION COMPANY</span>
+                    </div>
+                    <p class="text-gray-400 text-sm max-w-lg">
+                        Building strong infrastructure since 1998. Committed to durability, efficiency, and long-term structural reliability.
+                    </p>
+                </div>
+                
+                <div class="mt-8 md:mt-0 flex flex-col md:flex-row space-y-2 md:space-y-0 md:space-x-6 text-right">
+                    <span class="text-gray-400 font-bold">Founded: 1998</span>
+                    <a href="#services" class="text-gray-400 hover:text-white transition duration-300">Civil Projects</a>
